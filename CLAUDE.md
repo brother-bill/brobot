@@ -71,7 +71,7 @@ read -rs BROBOT_CONFIG_TOKEN && export BROBOT_CONFIG_TOKEN   # paste the cfg_…
 pnpm run config:pull-dev
 ```
 
-It calls `GET https://api.tahatime.com/api/config/bundle?app=brobot&env=dev`
+It calls `GET https://tahatime.com/api/config/bundle?app=brobot&env=dev`
 with the token as a bearer (`CONFIG_API_URL` overrides the base), then writes
 `.env` with mode 600 and keeps the previous file as `.env.prev`. The bootstrap lines
 (`DATABASE_URL`, …) come from the current `.env`, or from `.env.example` when
