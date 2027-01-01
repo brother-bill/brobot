@@ -18,7 +18,7 @@ import { ENV_KEYS, envKeyMeta } from './env.schema';
 
 export const TOKEN_ENV = 'BROBOT_CONFIG_TOKEN';
 export const API_URL_ENV = 'CONFIG_API_URL';
-export const DEFAULT_API_URL = 'https://api.tahatime.com/api';
+export const DEFAULT_API_URL = 'https://tahatime.com/api';
 
 export interface PullDevIo {
     env: Readonly<Record<string, string | undefined>>;
